@@ -14,7 +14,7 @@ library(tidyverse)
 # Data Import
 
 ```{r}
-jeopardy = read_csv("C:/Users/USER/Downloads/jeopardy.csv")
+jeopardy = read_csv("jeopardy.csv")
 ```
 
 ```{r}
